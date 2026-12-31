@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Jarvis Root</string>
+    <string name="nav_voice">Voz</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_history">Registro</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="root_active">ROOT ACTIVO</string>
+    <string name="root_inactive">SIN ROOT</string>
+    <string name="root_checking">VERIFICANDO</string>
+    <string name="root_preview">MODO PREVIEW</string>
+    <string name="ai_notice_firebase">IA local activa · Gemini en la nube requiere Firebase</string>
+    <string name="mic_tap_to_speak">Toca el núcleo para hablar con Jarvis</string>
+    <string name="mic_listening">Escuchando orden…</string>
+    <string name="mic_processing">Ejecutando orden…</string>
+    <string name="command_input_hint">Escribe una orden (ej: abre WhatsApp)</string>
+    <string name="content_desc_hud_banner">Panel de telemetría orbital de Jarvis</string>
+    <string name="content_desc_mic_orb">Botón de micrófono de Jarvis</string>
+    <string name="content_desc_send_command">Enviar orden</string>
+    <string name="content_desc_refresh_root">Reverificar permisos root</string>
+</resources>

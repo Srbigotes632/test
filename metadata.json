@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis Root",
+  "description": "Asistente de voz con acceso root para controlar apps, datos móviles, Bluetooth, pantalla, llamadas y mensajes mediante comandos naturales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
